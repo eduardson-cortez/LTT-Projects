@@ -1,0 +1,5 @@
+- Hi, I'm Eduardson Cortez
+- I am the main project repository for the courses found at my site:
+- I am so glad to meet you here
+- I hope we learn together
+- Let's learn technology todat
